@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BrieflyWork | Digital Micro-Projects</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="index.html">Briefly<span>Work</span></a>
+      <nav class="links">
+        <a href="#how">How It Works</a>
+        <a href="#projects">Browse Project</a>
+        <a href="#why">Why Us</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <a class="btn" href="#apply">JOIN THE QUEUE</a>
+      <button class="menu-btn" aria-label="Menu"><span class="hamburger"><span></span><span></span><span></span></span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="apply">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">Remote Digital Operations</div>
+          <h1 class="title">Put Your <span>Digital</span><br><span>Skills</span> to Work.</h1>
+          <p class="subtitle">At BrieflyWork, we help growing companies manage their digital operations by turning large projects into small, manageable micro-projects you can complete from your laptop. We handle the scope; you bring the skills.</p>
+          <img class="hero-art" src="assets/hero-desk.png" alt="Work from home specialist using laptop">
+          <div class="hero-badges hero-badges-spacer" aria-hidden="true"></div>
+        </div>
+        <aside class="form-card">
+          <h2>Start your first project with us</h2>
+          <form action="thank-you.html">
+            <div class="field"><label>Name</label><input type="text" placeholder="Full name" required></div>
+            <div class="field"><label>Email</label><input type="email" placeholder="you@example.com" required></div>
+            <div class="field"><label>WhatsApp Number</label><input type="tel" placeholder="+44 7123 456789" required></div>
+            <div class="field"><label>Projects Interest</label><select required><option value="">Select your project interest</option><option>Brand Voice Content Review</option><option>Website & Sales Funnel Review</option><option>Presentation Review</option><option>CRM Rules & Automation Review</option><option>Marketing Asset Review</option><option>Competitor Marketing Review</option></select></div>
+            <div class="field"><label>Others (Dropdown)</label><select><option value="">Select an option</option><option>Part-time availability</option><option>Monthly project interest</option><option>New to micro-projects</option><option>Experienced specialist</option></select></div>
+            <label class="consent"><input type="checkbox" required> <span>I consent to being contacted by a Project Coordinator via WhatsApp or Email.</span></label>
+            <button class="btn full" type="submit">SUBMIT APPLICATION</button>
+          </form>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section process" id="how">
+      <div class="container">
+        <div class="center">
+          <div class="eyebrow">Simple Steps</div>
+          <h2 class="title">Our Process</h2>
+        </div>
+        <div class="steps">
+          <div class="step-card"><div class="step-no">1</div><img src="assets/apply-laptop.png" alt="Apply"><h3>Apply</h3><p>Submit your details so we can match you with the right project categories.</p></div>
+          <div class="step-card"><div class="step-no">2</div><img src="assets/whatsapp-connect.png" alt="Connect"><h3>Connect</h3><p>A Project Coordinator will reach out via WhatsApp to walk you through our system.</p></div>
+          <div class="step-card"><div class="step-no">3</div><img src="assets/assignment-checklist.png" alt="Assignment"><h3>Assignment</h3><p>When a Micro-Project matches your skills, we send you a clear set of requirements.</p></div>
+          <div class="step-card"><div class="step-no">4</div><img src="assets/earnings.png" alt="Earnings"><h3>Earnings</h3><p>Complete your monthly assignments and receive your payments.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="center">
+          <div class="eyebrow">Open Opportunities</div>
+          <h2 class="title">Available Project</h2>
+          <p class="subtitle">Explore real-time micro-projects available for application. <br>Ready to start? Submit your application through our Apply Form.</p>
+        </div>
+        <div class="projects-grid">
+          <article class="project-card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L8 18l-4 1 1-4 11.5-11.5Z"/></svg></div><h3>Brand Voice Content Review</h3><p>Review AI-generated and technical content to ensure it matches the brand’s tone, professionalism, and messaging style.</p><div class="fee">Project Fee: <span>£60.00</span></div><a class="btn outline" href="#apply">Apply Now</a></article>
+          <article class="project-card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></div><h3>Website & Sales Funnel Review</h3><p>Review a client’s website and sales funnel to identify confusing steps and improve the overall user experience.</p><div class="fee">Project Fee: <span>£65.00</span></div><a class="btn outline" href="#apply">Apply Now</a></article>
+          <article class="project-card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19h16"/><path d="M6 17V9M12 17V5M18 17v-7"/><path d="M6 9l6-4 6 5"/></svg></div><h3>Presentation Review</h3><p>Review executive and client-facing presentations for clarity, structure, and professional appearance.</p><div class="fee">Project Fee: <span>£52.00</span></div><a class="btn outline" href="#apply">Apply Now</a></article>
+          <article class="project-card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7Z"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.9l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.9-.3 1.7 1.7 0 0 0-1 1.6V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1-1.6 1.7 1.7 0 0 0-1.9.3l-.1.1A2 2 0 1 1 4.2 17l.1-.1a1.7 1.7 0 0 0 .3-1.9 1.7 1.7 0 0 0-1.6-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.6-1 1.7 1.7 0 0 0-.3-1.9l-.1-.1A2 2 0 1 1 7 4.2l.1.1a1.7 1.7 0 0 0 1.9.3h.1a1.7 1.7 0 0 0 1-1.6V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.6h.1a1.7 1.7 0 0 0 1.9-.3l.1-.1A2 2 0 1 1 19.8 7l-.1.1a1.7 1.7 0 0 0-.3 1.9v.1a1.7 1.7 0 0 0 1.6 1h.1a2 2 0 1 1 0 4H21a1.7 1.7 0 0 0-1.6 1Z"/></svg></div><h3>CRM Rules & Automation Review</h3><p>Review lead-tagging rules and automation settings to confirm data is organised and flowing correctly.</p><div class="fee">Project Fee: <span>£65.00</span></div><a class="btn outline" href="#apply">Apply Now</a></article>
+          <article class="project-card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h12v18l-2-1-2 1-2-1-2 1-2-1-2 1V3Z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></div><h3>Marketing Asset Review</h3><p>Check marketing materials to ensure they follow brand guidelines and basic legal requirements.</p><div class="fee">Project Fee: <span>£55.00</span></div><a class="btn outline" href="#apply">Apply Now</a></article>
+          <article class="project-card"><div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4.5-4.5"/></svg></div><h3>Competitor Marketing Review</h3><p>Review a competitor’s online presence and provide a short summary of their messaging and positioning.</p><div class="fee">Project Fee: <span>£75.00</span></div><a class="btn outline" href="#apply">Apply Now</a></article>
+        </div>
+        <div class="project-action"><a class="btn" href="#apply">Explore All Open Opportunities</a></div>
+      </div>
+    </section>
+
+    <section class="section why" id="why">
+      <div class="container">
+        <div class="center">
+          <div class="eyebrow">Built for Specialists</div>
+          <h2 class="title">Why Us</h2>
+        </div>
+        <div class="why-grid">
+          <div class="why-card"><img src="assets/sofa-work.png" alt="Leverage Your Talent"><h3>Leverage Your Talent</h3><p>Use your professional skills on a flexible schedule that fits your life.</p></div>
+          <div class="why-card"><img src="assets/assignment-checklist.png" alt="Master 2026 Tools"><h3>Master 2026 Tools</h3><p>Gain hands-on experience with the latest AI and automation tools.</p></div>
+          <div class="why-card"><img src="assets/woman-desk.png" alt="Managed Portfolio"><h3>Managed Portfolio</h3><p>Build a track record within our agency for higher-value assignments.</p></div>
+          <div class="why-card"><img src="assets/earnings.png" alt="Project Earnings"><h3>Project Earnings</h3><p>Create a predictable secondary income stream without business overheads.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="center">
+          <div class="eyebrow">Common Questions</div>
+          <h2 class="title">FAQ SECTION</h2>
+          <p class="subtitle">To help you better understand our platform, we’ve compiled answers to some of the most common questions you might have.</p>
+        </div>
+        <div class="faq-wrap">
+          <div class="faq-img"><img src="assets/question-faq.png" alt="FAQ illustration"></div>
+          <div class="faq-list">
+            <details class="faq-item" open><summary>Is this a freelance bidding site like Upwork?</summary><p>No. We are a managed agency. You don't bid or compete. Once you are vetted, we match you with specific projects directly.</p></details>
+            <details class="faq-item"><summary>How do I receive my instructions?</summary><p>To ensure security and speed, all project briefs and guidelines are delivered by your dedicated Project Coordinator via WhatsApp.</p></details>
+            <details class="faq-item"><summary>Are there any hidden fees or "premium" memberships?</summary><p>Never. We are paid by our corporate clients. We never ask our specialists for money to join or work.</p></details>
+            <details class="faq-item"><summary>What is the minimum time commitment?</summary><p>There is no minimum. You can accept as many or as few Micro-Projects as your schedule allows.</p></details>
+            <details class="faq-item"><summary>How are my skills verified?</summary><p>We review your application and may assign a brief, paid "Test Project" to ensure you understand our quality standards.</p></details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta" id="join">
+      <div class="container">
+        <div class="cta-card">
+          <div><h2>Ready to Start Your First Project?</h2><p>Join our professional network of specialists and turn your expertise into project earnings today.</p><a class="btn" href="#apply">APPLY TO JOIN THE BOARD</a></div>
+          <img src="assets/woman-question.png" alt="Ready to start illustration">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div><a class="brand" href="index.html">Briefly<span>Work</span>.</a><div class="location">Location: United Kingdom (Remote)</div></div>
+        <div class="legal"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="anti-fraud.html">Anti-Fraud Policy</a></div>
+      </div>
+      <div class="bottom"><div>© 2026 BrieflyWork. All rights reserved.</div><div>Disclaimer: BrieflyWork is a managed service agency. Participation is subject to vetting and project availability. Earnings are not guaranteed.</div></div>
+    </div>
+  </footer>
+</body>
+</html>
